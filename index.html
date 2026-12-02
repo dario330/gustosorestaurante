@@ -1,1 +1,1139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gustoso · Gastro Kasbah en el Barrio Romántico de León</title>
+  <meta name="theme-color" content="#1c1712">
+  <meta name="description" content="Gustoso, la gastro kasbah de León: cocina de producto con toque de autor junto al Jardín del Cid, en el Barrio Romántico. Solo con reserva: 649 145 411.">
+  <meta property="og:title" content="Gustoso · Gastro Kasbah · León">
+  <meta property="og:description" content="Cocina de producto con toque de autor en el Barrio Romántico de León. Solo con reserva.">
+  <meta property="og:image" content="gustoso-imagen-01.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+/* Gustoso — "Gastro Kasbah": adobe, ocre, cobre y negro tribal */
+:root{
+  --adobe:#f4e8d3;
+  --adobe-2:#ead8b8;
+  --ochre:#d4a03c;
+  --ochre-2:#b9822a;
+  --copper:#c4805a;
+  --ink:#1c1712;
+  --ink-2:#2c241c;
+  --brown:#5a4330;
+  --mute:#7b6a57;
+  --line:rgba(28,23,18,.14);
+  --line-l:rgba(244,232,211,.16);
+  --display:"Syne", "Arial Black", sans-serif;
+  --sans:"DM Sans", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --zig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Cpath d='M0 20 L10 4 L20 20 L30 4 L40 20' fill='none' stroke='%231c1712' stroke-width='3'/%3E%3Cpath d='M0 20 L10 12 L20 20 L30 12 L40 20' fill='%23d4a03c'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--adobe);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .42 0 0 0 0 .28 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,footer,header{position:relative;z-index:1}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+em{font-style:normal;color:var(--copper)}
+.section{padding:clamp(4.5rem,10vw,8rem) clamp(1.2rem,6vw,6rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--display);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre-2);margin-bottom:1rem}
+.eyebrow::before{content:"";width:28px;height:10px;background:var(--zig) 0 0/20px 10px repeat-x}
+.section-head{max-width:760px;margin-bottom:3rem}
+.lead{font-size:1.12rem;color:var(--brown);margin-top:1.2rem;max-width:620px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hp{position:absolute;left:-9999px;opacity:0}
+[hidden]{display:none!important}
 
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem 1.7rem;background:var(--ink);color:var(--adobe);font:700 .85rem var(--display);letter-spacing:.08em;text-transform:uppercase;border-radius:999px;border:2px solid var(--ink);cursor:pointer;white-space:nowrap;transition:transform .4s var(--ease),background .3s,color .3s,box-shadow .4s}
+.btn:hover{transform:translateY(-3px);background:var(--copper);border-color:var(--copper);box-shadow:0 14px 30px -14px rgba(196,128,90,.8)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{color:var(--adobe)}
+.btn-small{padding:.65rem 1.2rem;font-size:.72rem}
+
+/* Splash */
+.splash{position:fixed;inset:0;z-index:300;background:var(--ink);display:grid;place-items:center;animation:splashOut .8s var(--ease) 1.3s forwards}
+.splash img{width:min(220px,50vw);opacity:0;animation:splashIn 1s var(--ease) .1s forwards}
+.splash.is-gone{opacity:0;visibility:hidden;pointer-events:none}
+@keyframes splashIn{from{opacity:0;transform:scale(.85) rotate(-4deg)}to{opacity:1;transform:none}}
+@keyframes splashOut{to{opacity:0;visibility:hidden;clip-path:inset(0 0 100% 0)}}
+
+/* Nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;gap:2rem;padding:1rem clamp(1.2rem,5vw,4rem);padding-top:calc(1rem + env(safe-area-inset-top));transition:background .4s,padding .4s}
+.nav.is-solid{background:rgba(244,232,211,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:calc(.6rem + env(safe-area-inset-top));padding-bottom:.6rem}
+.brand{margin-right:auto;display:block}
+.brand img{height:44px;width:auto}
+.brand-light{display:none}
+.nav-links{display:flex;gap:2rem;font-weight:500;font-size:.95rem}
+.nav-links a{position:relative;padding:.3rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:6px;background:var(--zig) 0 0/12px 6px repeat-x;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{display:none}
+
+/* Hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center;padding:clamp(7rem,12vh,9rem) clamp(1.2rem,6vw,6rem) clamp(3rem,6vh,5rem)}
+.pill{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem 1rem;border:1.5px solid var(--ink);border-radius:999px;font-size:.8rem;font-weight:600;margin-bottom:1.6rem;background:var(--adobe)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mute)}
+.dot.open{background:#4d9a4a;animation:pulse 2s infinite}
+.dot.closed{background:#c4573f}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(77,154,74,.6)}70%{box-shadow:0 0 0 10px rgba(77,154,74,0)}100%{box-shadow:0 0 0 0 rgba(77,154,74,0)}}
+.hero h1{font-size:clamp(2.8rem,5.8vw,5.4rem);font-weight:800}
+.hero h1 em{position:relative;display:inline-block}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.08em;height:.16em;background:var(--zig) 0 0/.5em .25em repeat-x;opacity:.9}
+.hero-sub{max-width:500px;margin:1.6rem 0 2rem;font-size:1.12rem;color:var(--brown)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-note{margin-top:1.3rem;font-size:.85rem;color:var(--mute);font-weight:500}
+.quick{display:none}
+.hero-text>*{opacity:0;transform:translateY(24px);animation:up 1s var(--ease) forwards}
+.hero-text>*:nth-child(1){animation-delay:1.5s}.hero-text>*:nth-child(2){animation-delay:1.6s}.hero-text>*:nth-child(3){animation-delay:1.72s}.hero-text>*:nth-child(4){animation-delay:1.8s}.hero-text>*:nth-child(5){animation-delay:1.86s}.hero-text>*:nth-child(6){animation-delay:1.95s}
+@keyframes up{to{opacity:1;transform:none}}
+.hero-media{position:relative;height:min(78vh,640px)}
+.arch{border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--adobe-2);box-shadow:0 30px 60px -30px rgba(28,23,18,.55)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch-main{position:absolute;right:0;top:0;width:78%;height:100%;border:6px solid var(--ink);animation:archIn 1.3s var(--ease) 1.4s both}
+.arch-mini{position:absolute;left:0;bottom:6%;width:40%;aspect-ratio:3/4;border:5px solid var(--adobe);animation:archIn 1.3s var(--ease) 1.65s both}
+@keyframes archIn{from{clip-path:inset(100% 0 0 0);transform:translateY(30px)}to{clip-path:inset(0);transform:none}}
+.badge{position:absolute;left:12%;top:2%;width:120px;height:120px;animation:spin 18s linear infinite;z-index:2}
+.badge text{font:700 10px var(--display);fill:var(--ink)}
+.badge::after{content:""}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.zigzag{height:20px;background:var(--zig) 0 0/40px 20px repeat-x}
+.zigzag-light{filter:invert(1) hue-rotate(180deg);opacity:.5;margin-bottom:2.4rem}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.is-in{opacity:1;transform:none}
+.reveal-img{clip-path:inset(10% 10% 10% 10% round 18px);transition:clip-path 1.3s var(--ease)}
+.reveal-img.is-in{clip-path:inset(0 round 0)}
+
+/* Kasbah */
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-bottom:3rem}
+.feature{background:var(--adobe-2);border-radius:22px;padding:1.8rem 1.6rem;border:1.5px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s}
+.feature:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 24px 40px -24px rgba(90,67,48,.6)}
+.f-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--ochre);font-size:1.4rem;margin-bottom:1.1rem}
+.feature h3{font-size:1.45rem;margin-bottom:.5rem}
+.feature p{color:var(--brown);font-size:.98rem}
+.gallery{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:260px 260px;gap:1rem}
+.g-item{position:relative;border-radius:22px;overflow:hidden;margin:0}
+.g-tall{grid-row:span 2}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.g-item:hover img{transform:scale(1.06)}
+.g-item figcaption{position:absolute;left:1rem;bottom:1rem;background:var(--adobe);color:var(--ink);font:700 .78rem var(--display);letter-spacing:.1em;text-transform:uppercase;padding:.45rem .9rem;border-radius:999px}
+
+/* Carta (fondo negro como el rótulo) */
+.carta{background:var(--ink);color:var(--adobe);position:relative}
+.carta .eyebrow{color:var(--ochre)}
+.carta-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:2.6rem;flex-wrap:wrap}
+.price-tag{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.price-tag strong{font:800 clamp(2.2rem,4vw,3rem) var(--display);color:var(--ochre);line-height:1}
+.price-tag span{font-size:.85rem;color:#c9b89c}
+.dish-strip{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem;margin:0 calc(-1*clamp(1.2rem,6vw,6rem));padding-left:clamp(1.2rem,6vw,6rem);padding-right:clamp(1.2rem,6vw,6rem);scrollbar-width:none}
+.dish-strip::-webkit-scrollbar{display:none}
+.dish{flex:0 0 clamp(240px,26vw,340px);scroll-snap-align:start;margin:0}
+.dish img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:999px 999px 16px 16px;border:3px solid var(--ochre);transition:transform .6s var(--ease)}
+.dish:hover img{transform:translateY(-6px)}
+.dish figcaption{font:600 .95rem var(--display);margin-top:.7rem;text-align:center}
+.strip-dots{display:flex;justify-content:center;gap:.4rem;margin:1rem 0 2.6rem}
+.strip-dots i{width:7px;height:7px;border-radius:99px;background:rgba(244,232,211,.25);transition:width .4s var(--ease),background .4s}
+.strip-dots i.on{width:22px;background:var(--ochre)}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.tab{background:none;border:1.5px solid var(--line-l);color:var(--adobe);font:700 .8rem var(--display);letter-spacing:.06em;text-transform:uppercase;padding:.8rem 1.3rem;border-radius:999px;cursor:pointer;transition:all .3s var(--ease);white-space:nowrap}
+.tab:hover{border-color:var(--ochre)}
+.tab.is-active{background:var(--ochre);border-color:var(--ochre);color:var(--ink)}
+.menu-panel{animation:panelIn .55s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.menu-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3.5rem}
+.menu-list li{padding:1.2rem 0;border-bottom:1px dashed var(--line-l)}
+.menu-list h3{font-size:1.3rem;font-weight:700;margin-bottom:.3rem}
+.menu-list p{color:#c9b89c;font-size:.95rem}
+.menu-note{margin-top:2rem;font-size:.85rem;color:#a8977e}
+
+/* Bodega */
+.bodega{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2.5rem,6vw,6rem);align-items:center;background:var(--ochre)}
+.bodega .eyebrow{color:var(--ink)}
+.bodega .eyebrow::before{filter:brightness(0)}
+.bodega-media .arch{aspect-ratio:3/4;border:6px solid var(--ink)}
+.bodega-text h2{margin-bottom:1.3rem}
+.bodega-text p{font-size:1.08rem;max-width:520px}
+.wine-chips{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
+.wine-chips li{border:1.5px solid var(--ink);border-radius:999px;padding:.45rem 1rem;font-weight:600;font-size:.9rem}
+
+/* Grupos */
+.grupos{padding-top:clamp(3.5rem,7vw,5rem);padding-bottom:clamp(3.5rem,7vw,5rem)}
+.grupos-card{background:var(--ink-2);color:var(--adobe);border-radius:32px;padding:clamp(2rem,5vw,4rem);position:relative;overflow:hidden;max-width:1100px;margin:0 auto}
+.grupos-card::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle,var(--copper) 0 10px,transparent 10px 22px);opacity:.25}
+.grupos-card .eyebrow{color:var(--ochre)}
+.grupos-card h2{max-width:620px;margin-bottom:1rem}
+.grupos-card p{color:#d6c6aa;max-width:560px}
+.grupos-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;position:relative;z-index:1}
+.grupos-card .btn{background:var(--ochre);border-color:var(--ochre);color:var(--ink)}
+.grupos-card .btn-ghost{background:transparent;color:var(--adobe);border-color:var(--adobe)}
+
+/* Reservas */
+.reserve{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2.5rem,6vw,6rem);align-items:start;background:var(--adobe-2)}
+.reserve>*,.visit>*,.bodega>*,.hero>*,.booking,.bk-step{min-width:0}
+.reserve-intro{position:sticky;top:120px}
+.reserve-intro h2{margin-bottom:1.2rem}
+.reserve-intro p{color:var(--brown)}
+.reserve-perks{list-style:none;margin-top:1.8rem}
+.reserve-perks li{padding:.8rem 0 .8rem 2rem;border-bottom:1px solid var(--line);position:relative;font-size:.97rem}
+.reserve-perks li::before{content:"";position:absolute;left:0;top:1.15rem;width:18px;height:9px;background:var(--zig) 0 0/18px 9px}
+.reserve-perks a{color:var(--copper);font-weight:600}
+.booking{background:var(--adobe);border:2px solid var(--ink);border-radius:26px;padding:clamp(1.3rem,3vw,2.4rem);box-shadow:10px 10px 0 var(--ink)}
+.steps{display:flex;gap:.5rem;margin-bottom:1.8rem}
+.step{flex:1;font:700 .68rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding-top:.7rem;border-top:3px solid var(--line);transition:all .4s}
+.step.is-on{color:var(--ink);border-color:var(--copper)}
+.bk-step{border:0;display:none}
+.bk-step.is-active{display:block;animation:panelIn .55s var(--ease)}
+.field-label{display:block;font:700 .74rem var(--display);letter-spacing:.1em;text-transform:uppercase;margin:1.5rem 0 .7rem}
+.field-label small{font-family:var(--sans);text-transform:none;letter-spacing:0;color:var(--mute);font-weight:400}
+.bk-step legend+.field-label{margin-top:0}
+.input{width:100%;background:#fffaf1;border:1.5px solid var(--line);border-radius:14px;padding:.9rem 1rem;color:var(--ink);font:400 16px var(--sans);transition:border-color .3s,box-shadow .3s}
+.input:focus{outline:none;border-color:var(--copper);box-shadow:0 0 0 4px rgba(196,128,90,.18)}
+.input.is-bad{border-color:#c4573f}
+.days{display:flex;gap:.5rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:.3rem}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 74px;scroll-snap-align:start;background:#fffaf1;border:1.5px solid var(--line);border-radius:16px;padding:.7rem 0;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.1rem;font-family:var(--sans);transition:all .3s var(--ease)}
+.day small{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.day strong{font:800 1.5rem var(--display);line-height:1.1}
+.day em{font-style:normal;font-size:.62rem;color:var(--mute)}
+.day:hover{border-color:var(--copper);transform:translateY(-2px)}
+.day.is-on{background:var(--ink);border-color:var(--ink);color:var(--adobe)}
+.day.is-on small,.day.is-on em{color:var(--ochre)}
+.stepper{display:flex;align-items:center;gap:1rem}
+.stp{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:1.4rem;cursor:pointer;transition:all .3s}
+.stp:hover{background:var(--ink);color:var(--adobe)}
+#bk-people{font:800 2.2rem var(--display);min-width:2ch;text-align:center;color:var(--copper)}
+.stepper-label{color:var(--brown)}
+.slots{display:flex;flex-wrap:wrap;gap:.5rem}
+.slot-group{width:100%;font:700 .7rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:.3rem 0 0}
+.slot,.chip{background:#fffaf1;border:1.5px solid var(--line);border-radius:999px;padding:.6rem 1rem;color:var(--ink);font:500 .92rem var(--sans);cursor:pointer;transition:all .3s var(--ease)}
+.slot:hover,.chip:hover{border-color:var(--copper)}
+.slot.is-on,.chip.is-on{background:var(--ochre);border-color:var(--ochre);font-weight:600}
+.slots-empty{color:#c4573f;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem}
+textarea.input{resize:vertical}
+.check{display:flex;gap:.7rem;align-items:flex-start;margin-top:1.3rem;font-size:.9rem;color:var(--brown);cursor:pointer}
+.check input{margin-top:.25rem;accent-color:var(--copper);width:18px;height:18px}
+.bk-error{color:#b2442e;font-size:.9rem;min-height:1.4em;margin-top:.9rem}
+.bk-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.bk-summary{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.4rem}
+.bk-summary span{background:var(--ink);color:var(--adobe);border-radius:999px;padding:.45rem .9rem;font-size:.85rem;font-weight:500}
+.bk-done{text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem;padding:1rem 0}
+.bk-done h3{font-size:2.1rem}
+.bk-done p{color:var(--brown);max-width:420px}
+.bk-done .bk-summary{justify-content:center}
+.check-anim svg{width:84px;height:84px}
+.check-anim circle{fill:none;stroke:var(--copper);stroke-width:2.5;stroke-dasharray:151;stroke-dashoffset:151;animation:draw .8s var(--ease) forwards}
+.check-anim path{fill:none;stroke:var(--copper);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .5s var(--ease) .6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.link-btn{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font:400 .9rem var(--sans)}
+
+/* Visítanos */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:stretch}
+.visit h2{margin-bottom:1.6rem}
+.address{font-size:1.3rem;line-height:1.4;margin-bottom:.6rem;font-weight:500}
+.phone{display:inline-block;font:800 clamp(2rem,4vw,2.8rem) var(--display);color:var(--copper);margin-bottom:1.8rem}
+.hours{width:100%;border-collapse:collapse;margin-bottom:2rem;font-size:.95rem}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th{text-align:left;font-weight:600;padding:.65rem 0}
+.hours td{text-align:right;color:var(--brown);white-space:nowrap}
+.hours tr.closed td{color:var(--mute)}
+.hours tr.today th,.hours tr.today td{color:var(--copper);font-weight:700}
+.hours tr.today th::after{content:" · hoy";font-size:.75rem}
+.visit-ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.visit-map{min-height:420px;border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid var(--ink)}
+.visit-map iframe{width:100%;height:100%;min-height:420px;border:0;filter:sepia(.35) saturate(.9)}
+
+/* Footer */
+.footer{background:var(--ink);color:var(--adobe);text-align:center;padding:0 1.2rem 3rem}
+.footer .zigzag{margin:0 -1.2rem 2.6rem}
+.footer-logo{width:170px;margin:0 auto 1.2rem}
+.footer p{color:#c9b89c;font-size:.92rem}
+.footer-small{margin-top:.6rem;font-size:.78rem!important;color:#8f7f69!important}
+
+.tabbar{display:none}
+
+/* Tablet */
+@media (max-width:1000px){
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:7rem}
+  .hero-media{height:520px;max-width:560px;width:100%;margin:0 auto}
+  .features{grid-template-columns:1fr}
+  .menu-list{grid-template-columns:1fr}
+  .bodega,.reserve,.visit{grid-template-columns:1fr}
+  .bodega-media{max-width:420px}
+  .reserve-intro{position:relative;top:0}
+}
+
+/* ===== MÓVIL tipo app ===== */
+@media (max-width:760px){
+  body{font-size:16px}
+  html{scroll-padding-top:64px}
+  .section{padding:3.4rem 1.15rem}
+  h2{font-size:clamp(1.95rem,8.6vw,2.4rem)}
+  .section-head{margin-bottom:1.8rem}
+  .lead{font-size:1rem}
+
+  .nav{padding:.7rem 1.15rem;padding-top:calc(.7rem + env(safe-area-inset-top));gap:.7rem}
+  .brand img{height:36px}
+  .nav .btn-small{display:none}
+  .nav-call{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--ink)}
+  .nav-call svg{width:18px;height:18px;fill:none;stroke:var(--adobe);stroke-width:1.8;stroke-linejoin:round}
+
+  .splash{animation-delay:.9s}
+  .hero-text>*:nth-child(n){animation-delay:1.05s}
+  .arch-main{animation-delay:.95s}.arch-mini{animation-delay:1.15s}
+
+  .hero{padding:5.2rem 1.15rem 2.4rem;gap:1.6rem}
+  .hero-media{order:-1;height:auto;aspect-ratio:1/1.02;max-width:none}
+  .arch-main{width:82%;border-width:5px}
+  .arch-mini{width:42%;bottom:2%;border-width:4px}
+  .badge{width:92px;height:92px;left:auto;right:2%;top:auto;bottom:4%}
+  .pill{font-size:.72rem;margin-bottom:1rem}
+  .hero h1{font-size:clamp(2.6rem,12.5vw,3.4rem)}
+  .hero-sub{font-size:1rem;margin:1rem 0 1.2rem}
+  .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin-bottom:.7rem}
+  .quick a{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding:.75rem .3rem;border:1.5px solid var(--ink);border-radius:16px;font-size:.8rem;font-weight:600;background:var(--adobe-2)}
+  .quick span{font-size:1.15rem;color:var(--copper);line-height:1}
+  .hero-ctas{display:block}
+  .hero-ctas .btn{width:100%}
+  .hero-ctas .btn-ghost{display:none}
+  .hero-note{text-align:center;margin-top:.8rem}
+
+  .features{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;margin:0 -1.15rem 2rem;padding:0 1.15rem .3rem;scrollbar-width:none}
+  .features::-webkit-scrollbar{display:none}
+  .feature{flex:0 0 80%;scroll-snap-align:start;padding:1.4rem 1.2rem}
+  .feature:hover{transform:none}
+  .gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 150px;gap:.6rem}
+  .g-tall{grid-column:span 2;grid-row:auto}
+  .g-item{border-radius:16px}
+  .g-item figcaption{font-size:.66rem;left:.6rem;bottom:.6rem}
+
+  .carta-head{margin-bottom:1.6rem;align-items:flex-start}
+  .price-tag{align-items:flex-start;text-align:left}
+  .dish-strip{margin:0 -1.15rem;padding:0 1.15rem .4rem;gap:.8rem}
+  .dish{flex:0 0 72%}
+  .dish figcaption{font-size:.88rem}
+  .strip-dots{margin:.8rem 0 1.6rem}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;position:sticky;top:60px;z-index:5;margin:0 -1.15rem 1rem;padding:.7rem 1.15rem;background:rgba(28,23,18,.94);backdrop-filter:blur(10px)}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;padding:.7rem 1.05rem;font-size:.72rem}
+  .menu-list li{padding:1rem 0}
+  .menu-list h3{font-size:1.12rem}
+  .menu-list p{font-size:.9rem}
+
+  .bodega{gap:1.6rem}
+  .bodega-media{max-width:none}
+  .bodega-media .arch{aspect-ratio:4/3.4;border-width:5px}
+  .bodega-text p{font-size:1rem}
+
+  .grupos{padding:2.4rem 1.15rem}
+  .grupos-card{border-radius:24px;padding:1.8rem 1.3rem}
+  .grupos-ctas{display:grid;gap:.6rem}
+  .grupos-ctas .btn{width:100%}
+
+  .reserve{gap:1.4rem}
+  .reserve-perks li{font-size:.9rem;padding:.65rem 0 .65rem 1.8rem}
+  .booking{padding:1.2rem 1rem 1.4rem;border-radius:22px;box-shadow:6px 6px 0 var(--ink)}
+  .steps{margin-bottom:1.3rem}
+  .step{font-size:.6rem}
+  .days{margin:0 -1rem;padding:0 1rem .3rem}
+  .day{flex:0 0 66px}
+  .grid2{grid-template-columns:1fr}
+  .bk-next,.bk-actions .btn{width:100%}
+  .bk-actions{flex-direction:column-reverse;gap:.6rem}
+  .bk-done h3{font-size:1.8rem}
+
+  .visit{gap:1.6rem}
+  .address{font-size:1.1rem}
+  .phone{font-size:2rem;margin-bottom:1.2rem}
+  .hours{font-size:.86rem}
+  .visit-ctas{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+  .visit-ctas .btn{padding:1rem .5rem;font-size:.75rem}
+  .visit-map,.visit-map iframe{min-height:280px}
+  .visit-map{border-width:5px}
+
+  .footer{padding-bottom:calc(6.6rem + env(safe-area-inset-bottom))}
+  .footer-logo{width:140px}
+
+  .tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:110;padding:.4rem .4rem calc(.45rem + env(safe-area-inset-bottom));background:rgba(28,23,18,.95);backdrop-filter:blur(16px);transform:translateY(110%);transition:transform .5s var(--ease)}
+  .tabbar.is-ready{transform:none}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:.2rem;font-size:.64rem;font-weight:600;color:#a8977e;padding:.3rem 0;transition:color .3s}
+  .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+  .tabbar a.is-on{color:var(--ochre)}
+  .tab-main span{display:grid;place-items:center;width:50px;height:50px;margin-top:-22px;border-radius:50%;background:var(--ochre);color:var(--ink);border:4px solid var(--ink);box-shadow:0 8px 20px -6px rgba(212,160,60,.7)}
+  .tabbar a.tab-main{color:var(--adobe)}
+}
+@media (max-width:360px){
+  .hero h1{font-size:2.4rem}
+  .quick a{font-size:.72rem}
+}
+@media (prefers-reduced-motion: reduce){
+  .badge{animation:none}
+}
+
+/* Menús para grupos */
+.grupos{background:var(--adobe)}
+.menus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;align-items:stretch}
+.menu-card{background:#fffaf1;border:2px solid var(--ink);border-radius:999px 999px 24px 24px;padding:3.2rem 1.6rem 1.8rem;display:flex;flex-direction:column;box-shadow:8px 8px 0 var(--ochre);transition:transform .5s var(--ease)}
+.menu-card:hover{transform:translateY(-6px)}
+.menu-card header{text-align:center;padding-bottom:1.2rem;margin-bottom:1rem;border-bottom:2px dashed var(--line)}
+.m-name{display:block;font:700 .8rem var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.m-price{display:block;font:800 3rem var(--display);line-height:1;margin-top:.3rem;color:var(--copper)}
+.menu-card ul{list-style:none;display:flex;flex-direction:column;gap:.75rem;text-align:center;font-size:.95rem}
+.menu-card li{line-height:1.4}
+.menu-card li.m-choice{font-style:italic;color:var(--brown)}
+.menu-card li.m-choice em{display:block;font-family:var(--display);font-weight:800;font-style:normal;color:var(--copper);margin:.2rem 0}
+.menu-card li.m-dessert{margin-top:auto;padding-top:.9rem;border-top:2px dashed var(--line);font-weight:600}
+.menu-card-dark{background:var(--ink);color:var(--adobe);box-shadow:8px 8px 0 var(--copper)}
+.menu-card-dark header,.menu-card-dark li.m-dessert{border-color:var(--line-l)}
+.menu-card-dark .m-name{color:#c9b89c}
+.menu-card-dark .m-price{color:var(--ochre)}
+.menus-note{margin-top:1.6rem;font-size:.9rem;color:var(--mute);text-align:center}
+.grupos-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.4rem}
+.insta{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;padding:.55rem 1.1rem;border:1.5px solid var(--line-l);border-radius:999px;color:var(--adobe);font-weight:600;font-size:.9rem;transition:background .3s,color .3s}
+.insta:hover{background:var(--ochre);color:var(--ink)}
+.insta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+@media (max-width:1000px){
+  .menus{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;margin:0 calc(-1*clamp(1.2rem,6vw,6rem));padding:0 clamp(1.2rem,6vw,6rem) 1rem;scrollbar-width:none}
+  .menus::-webkit-scrollbar{display:none}
+  .menu-card{flex:0 0 min(78%,360px);scroll-snap-align:center}
+}
+@media (max-width:760px){
+  .grupos{padding:3.4rem 1.15rem}
+  .menus{margin:0 -1.15rem;padding:0 1.15rem 1rem}
+  .menu-card{flex:0 0 84%;padding:2.6rem 1.2rem 1.5rem;box-shadow:6px 6px 0 var(--ochre)}
+  .menu-card-dark{box-shadow:6px 6px 0 var(--copper)}
+  .m-price{font-size:2.5rem}
+  .menu-card ul{font-size:.9rem;gap:.6rem}
+  .grupos-ctas{display:grid}
+  .grupos-ctas .btn{width:100%}
+}
+
+@media (max-width:760px){.menu-card{border-radius:150px 150px 22px 22px;padding-top:2.2rem}}
+
+</style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"Restaurant","name":"Gustoso",
+    "servesCuisine":"Cocina de autor, producto leonés","telephone":"+34 649 145 411","priceRange":"35-45 €",
+    "acceptsReservations":"True",
+    "address":{"@type":"PostalAddress","streetAddress":"Calle del Cid, 8","postalCode":"24003","addressLocality":"León","addressCountry":"ES"},
+    "openingHoursSpecification":[
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday","Sunday"],"opens":"13:00","closes":"17:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"20:00","closes":"23:59"}
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="splash" aria-hidden="true"><img src="gustoso-imagen-02.png" alt=""></div>
+
+  <header class="nav">
+    <a href="#inicio" class="brand" aria-label="Gustoso, inicio"><img src="gustoso-imagen-03.png" alt="Gustoso" class="brand-dark"><img src="gustoso-imagen-02.png" alt="" class="brand-light" aria-hidden="true"></a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#kasbah">La Kasbah</a>
+      <a href="#carta">Carta</a>
+      <a href="#bodega">Bodega</a>
+      <a href="#grupos">Menús grupo</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+    <a href="#reservar" class="btn btn-small">Reservar</a>
+    <a href="tel:+34649145411" class="nav-call" aria-label="Llamar al 649 145 411"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <p class="pill"><span class="dot" id="live-dot"></span><span id="live-status">Barrio Romántico · León</span></p>
+        <h1>Una <em>kasbah</em><br>en el corazón<br>de León.</h1>
+        <p class="hero-sub">Cocina de producto con toque de autor, paredes de adobe y una sala que se disfruta con los cinco sentidos. Junto al Jardín del Cid.</p>
+        <div class="quick" aria-label="Accesos rápidos">
+          <a href="tel:+34649145411"><span>☏</span>Llamar</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Gustoso+Calle+del+Cid+8+Le%C3%B3n" target="_blank" rel="noopener"><span>➚</span>Cómo llegar</a>
+          <a href="#carta"><span>☰</span>Carta</a>
+        </div>
+        <div class="hero-ctas">
+          <a href="#reservar" class="btn">Reservar mesa</a>
+          <a href="#carta" class="btn btn-ghost">Ver la carta</a>
+        </div>
+        <p class="hero-note">Solo con reserva · Viernes, sábado y domingo</p>
+      </div>
+      <div class="hero-media">
+        <div class="arch arch-main"><img src="gustoso-imagen-01.webp" alt="Sala del Gustoso con el mural del mono en el techo y lámpara de globos" fetchpriority="high"></div>
+        <div class="arch arch-mini"><img src="gustoso-imagen-04.webp" alt="Fachada del Gustoso de noche con su rótulo iluminado"></div>
+        <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#circ" textLength="286" lengthAdjust="spacingAndGlyphs">GASTRO KASBAH · LEÓN · GASTRO KASBAH · LEÓN ·</textPath></text>
+        </svg>
+      </div>
+    </section>
+
+    <div class="zigzag" aria-hidden="true"></div>
+
+    <!-- KASBAH -->
+    <section class="kasbah section" id="kasbah">
+      <div class="section-head">
+        <p class="eyebrow reveal">La Kasbah</p>
+        <h2 class="reveal">Adobe, vidrieras y un leopardo en la entrada.</h2>
+        <p class="lead reveal">Una <strong>kasbah</strong> es una ciudadela de adobe del norte de África, de muros ocres y puertas en arco. Gustoso trae ese espíritu al centro de León: es la joya de la familia de Leña al Mono y El Deseo del Mono, un espacio con alma donde la modernidad y la tradición leonesa se dan la mano.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal"><span class="f-icon">◈</span><h3>Paredes de adobe</h3><p>Como las de Tierra de Campos, decoradas con motivos que te llevan a las kasbahs de África.</p></article>
+        <article class="feature reveal"><span class="f-icon">✺</span><h3>Vidrieras de colores</h3><p>Un mosaico de cristales multicolor te recibe en la entrada, un guiño a León.</p></article>
+        <article class="feature reveal"><span class="f-icon">☾</span><h3>Murales y antigüedades</h3><p>Murales naíf, lámparas, una talla del siglo XVII y piezas traídas de anticuarios de media España.</p></article>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="g-item g-tall reveal-img"><img src="gustoso-imagen-05.webp" alt="Sala con columnas decoradas con motivos geométricos negros y dorados" loading="lazy"><figcaption>La sala</figcaption></figure>
+        <figure class="g-item reveal-img"><img src="gustoso-imagen-06.webp" alt="Esquina del Gustoso en la calle del Cid de noche" loading="lazy"><figcaption>Calle del Cid</figcaption></figure>
+        <figure class="g-item reveal-img"><img src="gustoso-imagen-01.webp" alt="Mural del mono en el techo del comedor" loading="lazy"><figcaption>El mono</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- CARTA -->
+    <section class="carta section" id="carta">
+      <div class="carta-head">
+        <div>
+          <p class="eyebrow reveal">La carta</p>
+          <h2 class="reveal">Corta, de producto<br>y con firma propia.</h2>
+        </div>
+        <p class="price-tag reveal"><strong>35–45 €</strong><span>precio medio por persona</span></p>
+      </div>
+
+      <div class="dish-strip" id="dishes">
+        <figure class="dish"><img src="gustoso-imagen-07.webp" alt="Brocheta de pulpo y panceta sobre puré de boniato" loading="lazy"><figcaption>Brocheta de pulpo y panceta</figcaption></figure>
+        <figure class="dish"><img src="gustoso-imagen-08.webp" alt="Oreja guisada" loading="lazy"><figcaption>Oreja guisada</figcaption></figure>
+        <figure class="dish"><img src="gustoso-imagen-09.webp" alt="Canelón relleno de pollo de corral con bechamel trufada" loading="lazy"><figcaption>Canelón de pollo de corral</figcaption></figure>
+        <figure class="dish"><img src="gustoso-imagen-10.webp" alt="Endivias braseadas con jamón ibérico" loading="lazy"><figcaption>Endivias con ibérico</figcaption></figure>
+        <figure class="dish"><img src="gustoso-imagen-11.webp" alt="Steak tartar Gustoso con pan brioche y patatas paja" loading="lazy"><figcaption>Steak Tartar "Gustoso"</figcaption></figure>
+        <figure class="dish"><img src="gustoso-imagen-12.webp" alt="Tarta de queso con helado de frambuesa" loading="lazy"><figcaption>Tarta de queso y helado de frambuesa</figcaption></figure>
+      </div>
+      <div class="strip-dots" id="strip-dots" aria-hidden="true"></div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="compartir">Para compartir</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="cuchara">Cuchara y clásicos</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="principales">Principales</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="postres">Postres</button>
+      </div>
+
+      <div class="menu-panel is-active" data-panel="compartir" role="tabpanel">
+        <ul class="menu-list">
+          <li><h3>Gilda braseada</h3><p>La clásica, reinventada: en cuchara, con aceituna esferificada.</p></li>
+          <li><h3>Vieira del Pacífico</h3><p>Con mayonesa acevichada y huevas picantes.</p></li>
+          <li><h3>Croqueta de cecina</h3><p>Con queso Idiazábal y polvo de cecina.</p></li>
+          <li><h3>Croqueta de gamba al ajillo</h3><p>Con tartar de crustáceo.</p></li>
+          <li><h3>Ensaladilla</h3><p>Con gambón al ajillo.</p></li>
+          <li><h3>Ensalada de tomate</h3><p>Con burratina y pesto de pistacho.</p></li>
+          <li><h3>Cecina de buey</h3><p>De "Bueyes de León".</p></li>
+          <li><h3>Alcachofa confitada</h3><p>Con yema de huevo, queso curado y viruta de torrezno.</p></li>
+          <li><h3>Steak Tartar "Gustoso"</h3><p>El tartar de la casa.</p></li>
+          <li><h3>Baby smash</h3><p>Con torrezno y mayonesa china.</p></li>
+        </ul>
+      </div>
+      <div class="menu-panel" data-panel="cuchara" role="tabpanel" hidden>
+        <ul class="menu-list">
+          <li><h3>Patatas a la importancia</h3><p>Con oreja guisada. Un guiño a la cocina leonesa de siempre.</p></li>
+          <li><h3>Garbanzos pico pardal</h3><p>Con berberechos y rape.</p></li>
+          <li><h3>Canelón de pollo de corral</h3><p>Relleno, con su bechamel trufada.</p></li>
+        </ul>
+      </div>
+      <div class="menu-panel" data-panel="principales" role="tabpanel" hidden>
+        <ul class="menu-list">
+          <li><h3>Lagarto ibérico de bellota</h3><p>Con berenjena china, salsa de carne y miso.</p></li>
+          <li><h3>Lomo bajo de vaca "La Finca"</h3><p>Con pimientos de Padrón y salsa Café de París.</p></li>
+          <li><h3>Carrillada al chocolate</h3><p>Carrillera de cerdo guisada con un toque de chocolate.</p></li>
+          <li><h3>Brocheta de pulpo y panceta</h3><p>A baja temperatura, con puré de boniato.</p></li>
+          <li><h3>Calamar de potera a la plancha</h3><p>Con crunch de avellana y salsa de su tinta.</p></li>
+          <li><h3>Corvina al horno</h3><p>Con pil-pil verde y espárragos trigueros.</p></li>
+          <li><h3>Tacos de bacalao en tempura</h3><p>Con crema de coliflor tostada y shiitake encurtido.</p></li>
+        </ul>
+      </div>
+      <div class="menu-panel" data-panel="postres" role="tabpanel" hidden>
+        <ul class="menu-list">
+          <li><h3>Tarta de queso</h3><p>Con helado de frambuesa.</p></li>
+          <li><h3>Tartaleta de mascarpone</h3><p>Con gelatina de naranja sanguina y helado de leche merengada.</p></li>
+          <li><h3>Tarta cremosa de chocolate</h3><p>Con aceite de oliva y un punto de sal.</p></li>
+          <li><h3>Flan de vainilla</h3><p>Hecho a baja temperatura.</p></li>
+        </ul>
+      </div>
+      <p class="menu-note">La carta cambia con la temporada. Consulta precios y alérgenos en el restaurante.</p>
+    </section>
+
+    <!-- BODEGA -->
+    <section class="bodega section" id="bodega">
+      <div class="bodega-media reveal-img"><div class="arch"><img src="gustoso-imagen-06.webp" alt="El Gustoso visto desde la calle del Cid" loading="lazy"></div></div>
+      <div class="bodega-text">
+        <p class="eyebrow reveal">Bodega</p>
+        <h2 class="reveal">Empieza en León.<br>Termina donde quieras.</h2>
+        <p class="reveal">Decenas de referencias que arrancan en los vinos leoneses —Prieto Picudo, Mencía del Bierzo, Albarín— y recorren toda España. Servidos en copa Riedel, como se merecen.</p>
+        <ul class="wine-chips reveal">
+          <li>Prieto Picudo</li><li>Mencía · Bierzo</li><li>Albarín</li><li>Godello</li><li>Ribera</li><li>Rioja</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GRUPOS -->
+    <section class="grupos section" id="grupos">
+      <div class="section-head">
+        <p class="eyebrow reveal">Menús para grupos</p>
+        <h2 class="reveal">Comidas de empresa, cumpleaños y cenas de Navidad.</h2>
+        <p class="lead reveal">Tres menús cerrados para que solo os preocupéis de disfrutar. Todos incluyen agua y pan; la bodega va aparte.</p>
+      </div>
+      <div class="menus" id="menus">
+        <article class="menu-card reveal">
+          <header><span class="m-name">Menú 1</span><strong class="m-price">47 €</strong></header>
+          <ul>
+            <li>Vieira del Pacífico con mahonesa acevichada</li>
+            <li>Croqueta de gamba al ajillo con tartar de crustáceo</li>
+            <li>Alcachofa confitada, yema de huevo, queso curado y viruta de torrezno</li>
+            <li>Steak Tartar "Gustoso"</li>
+            <li>Brocheta de pulpo, panceta a baja temperatura y puré de boniato</li>
+            <li>Canelón relleno de pollo de corral con su bechamel trufada</li>
+            <li class="m-dessert">Tartaleta de mascarpone, gelatina de naranja sanguina y helado de leche merengada</li>
+          </ul>
+        </article>
+        <article class="menu-card menu-card-dark reveal">
+          <header><span class="m-name">Menú 2</span><strong class="m-price">52 €</strong></header>
+          <ul>
+            <li>Ensalada de tomate con burratina y pesto de pistacho</li>
+            <li>Cecina de buey "Bueyes de León"</li>
+            <li>Calamar de potera a la plancha, crunch de avellana y salsa de su tinta</li>
+            <li>Brocheta de pulpo, panceta a baja temperatura y puré de boniato</li>
+            <li>Lomo bajo de vaca "La Finca", pimientos de Padrón y salsa Café de París</li>
+            <li class="m-dessert">Tarta de queso y helado de frambuesa</li>
+          </ul>
+        </article>
+        <article class="menu-card reveal">
+          <header><span class="m-name">Menú 3</span><strong class="m-price">55 €</strong></header>
+          <ul>
+            <li>Vieira del Pacífico con mayo acevichada y huevas picantes</li>
+            <li>Croqueta de cecina y queso Idiazábal</li>
+            <li>Ensaladilla con gambón al ajillo</li>
+            <li>Patatas a la importancia con oreja guisada</li>
+            <li class="m-choice">A elegir: lagarto ibérico de bellota con berenjena china, salsa de carne y miso <em>o</em> corvina al horno con pil-pil verde y espárragos trigueros</li>
+            <li class="m-dessert">Tartaleta de mascarpone, gelatina de naranja sanguina y helado de leche merengada</li>
+          </ul>
+        </article>
+      </div>
+      <p class="menus-note reveal">Precio por persona. Los menús incluyen agua y pan. Bodega no incluida.</p>
+      <div class="grupos-ctas reveal">
+        <a href="tel:+34649145411" class="btn">Reservar grupo · 649 145 411</a>
+        <a href="#reservar" class="btn btn-ghost">Reservar mesa online</a>
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section class="reserve section" id="reservar">
+      <div class="reserve-intro">
+        <p class="eyebrow reveal">Reservas</p>
+        <h2 class="reveal">Gustoso funciona <em>solo con reserva.</em></h2>
+        <p class="reveal">Elige día, hora y cuántos sois. Te confirmamos la mesa por teléfono lo antes posible.</p>
+        <ul class="reserve-perks reveal">
+          <li>Abrimos viernes, sábado y domingo</li>
+          <li>Grupos de más de 10: llámanos al <a href="tel:+34649145411">649 145 411</a></li>
+          <li>Avísanos de alergias en los comentarios</li>
+        </ul>
+      </div>
+
+      <form class="booking" id="booking" novalidate>
+        <div class="steps" aria-hidden="true">
+          <span class="step is-on">1 · Cuándo</span><span class="step">2 · Quién</span><span class="step">3 · Listo</span>
+        </div>
+
+        <fieldset class="bk-step is-active" data-step="1">
+          <legend class="sr">Día, personas y hora</legend>
+          <label class="field-label">¿Qué día?</label>
+          <div class="days" id="days" role="radiogroup" aria-label="Elige el día"></div>
+
+          <label class="field-label">¿Cuántos sois?</label>
+          <div class="stepper">
+            <button type="button" class="stp" data-d="-1" aria-label="Menos personas">−</button>
+            <output id="bk-people" aria-live="polite">2</output>
+            <button type="button" class="stp" data-d="1" aria-label="Más personas">+</button>
+            <span class="stepper-label">personas</span>
+          </div>
+
+          <label class="field-label">¿A qué hora?</label>
+          <div class="slots" id="slots" role="radiogroup" aria-label="Elige la hora"></div>
+          <p class="bk-error" id="err-1" role="alert"></p>
+          <button type="button" class="btn bk-next" data-go="2">Continuar</button>
+        </fieldset>
+
+        <fieldset class="bk-step" data-step="2">
+          <legend class="sr">Tus datos</legend>
+          <div class="bk-summary" id="bk-summary-2"></div>
+          <div class="grid2">
+            <div><label class="field-label" for="bk-name">Nombre</label><input id="bk-name" class="input" autocomplete="name" required></div>
+            <div><label class="field-label" for="bk-phone">Teléfono</label><input id="bk-phone" class="input" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          </div>
+          <label class="field-label" for="bk-email">Email <small>(opcional)</small></label>
+          <input id="bk-email" class="input" type="email" autocomplete="email">
+          <label class="field-label">Ocasión</label>
+          <div class="chips" id="bk-zone">
+            <button type="button" class="chip is-on" data-v="Sin ocasión especial">Normal</button>
+            <button type="button" class="chip" data-v="Cumpleaños">Cumpleaños</button>
+            <button type="button" class="chip" data-v="Aniversario">Aniversario</button>
+            <button type="button" class="chip" data-v="Negocios">Negocios</button>
+          </div>
+          <label class="field-label" for="bk-notes">Comentarios <small>(alergias, trona, celebración…)</small></label>
+          <textarea id="bk-notes" class="input" rows="3"></textarea>
+          <label class="check"><input type="checkbox" id="bk-ok"> Acepto que Gustoso use estos datos solo para gestionar mi reserva.</label>
+          <input type="text" name="website" id="bk-hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="bk-error" id="err-2" role="alert"></p>
+          <div class="bk-actions">
+            <button type="button" class="btn btn-ghost" data-go="1">Atrás</button>
+            <button type="submit" class="btn" id="bk-send">Solicitar reserva</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="bk-step" data-step="3">
+          <legend class="sr">Reserva enviada</legend>
+          <div class="bk-done">
+            <div class="check-anim" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-15"/></svg></div>
+            <h3 id="bk-done-title">¡Solicitud enviada!</h3>
+            <p id="bk-done-text">Te llamaremos para confirmarla.</p>
+            <div class="bk-summary" id="bk-summary-3"></div>
+            <div class="bk-actions bk-fallback" id="bk-fallback" hidden>
+              <a class="btn" id="bk-wa" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+              <a class="btn btn-ghost" href="tel:+34649145411">Llamar · 649 145 411</a>
+            </div>
+            <button type="button" class="link-btn" id="bk-new">Hacer otra reserva</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <!-- VISÍTANOS -->
+    <section class="visit section" id="visitanos">
+      <div class="visit-info">
+        <p class="eyebrow reveal">Visítanos</p>
+        <h2 class="reveal">Junto al <em>Jardín del Cid.</em></h2>
+        <p class="address reveal">Calle del Cid, 8 (chaflán)<br>Barrio Romántico · 24003 León</p>
+        <a href="tel:+34649145411" class="phone reveal">649 145 411</a>
+        <table class="hours reveal" aria-label="Horario">
+          <tr data-day="1" class="closed"><th>Lunes</th><td>Cerrado</td></tr>
+          <tr data-day="2" class="closed"><th>Martes</th><td>Cerrado</td></tr>
+          <tr data-day="3" class="closed"><th>Miércoles</th><td>Cerrado</td></tr>
+          <tr data-day="4" class="closed"><th>Jueves</th><td>Cerrado</td></tr>
+          <tr data-day="5"><th>Viernes</th><td>13:00–17:00 · 20:00–00:00</td></tr>
+          <tr data-day="6"><th>Sábado</th><td>13:00–17:00 · 20:00–00:00</td></tr>
+          <tr data-day="0"><th>Domingo</th><td>13:00–17:00</td></tr>
+        </table>
+        <div class="visit-ctas reveal">
+          <a href="#reservar" class="btn">Reservar</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Gustoso+Calle+del+Cid+8+Le%C3%B3n" target="_blank" rel="noopener" class="btn btn-ghost">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="visit-map reveal-img">
+        <iframe title="Mapa de Gustoso" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calle+del+Cid+8,+24003+Le%C3%B3n&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="zigzag zigzag-light" aria-hidden="true"></div>
+    <img src="gustoso-imagen-02.png" alt="Gustoso" class="footer-logo">
+    <p>Calle del Cid, 8 · 24003 León · <a href="tel:+34649145411">649 145 411</a></p>
+    <a class="insta" href="https://www.instagram.com/gustosoleon/" target="_blank" rel="noopener" aria-label="Instagram de Gustoso"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1"/></svg>@gustosoleon</a>
+    <p class="footer-small">De la familia de Leña al Mono y El Deseo del Mono · © <span id="year">2026</span> Gustoso</p>
+  </footer>
+
+  <nav class="tabbar" aria-label="Navegación móvil">
+    <a href="#inicio" data-sec="inicio"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+    <a href="#carta" data-sec="carta"><svg viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg>Carta</a>
+    <a href="#reservar" data-sec="reservar" class="tab-main"><span><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg></span>Reservar</a>
+    <a href="#kasbah" data-sec="kasbah"><svg viewBox="0 0 24 24"><path d="M5 21V10a7 7 0 0 1 14 0v11M9 21v-6a3 3 0 0 1 6 0v6"/></svg>Kasbah</a>
+    <a href="#visitanos" data-sec="visitanos"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Llegar</a>
+  </nav>
+
+  <script>
+/* Gustoso — interacciones (IIFE, sin módulos) */
+(function () {
+  'use strict';
+  var safe = function (fn, name) { try { fn(); } catch (e) { console.warn('[gustoso] ' + name, e); } };
+
+  // Splash: segunda red de seguridad (la primera es la animación CSS)
+  function initSplash() {
+    var s = document.querySelector('.splash');
+    if (!s) return;
+    setTimeout(function () { s.classList.add('is-gone'); }, 2300);
+  }
+
+  function initNav() {
+    var nav = document.querySelector('.nav');
+    var fab = document.querySelector('.fab');
+    var onScroll = function () {
+      var y = window.scrollY;
+      nav.classList.toggle('is-solid', y > 40);
+      if (fab) {
+        fab.classList.toggle('is-visible', y > window.innerHeight * 0.6);
+        var r = document.getElementById('reservar');
+        if (r) { var b = r.getBoundingClientRect(); fab.classList.toggle('is-hidden-sec', b.top < window.innerHeight && b.bottom > 0); }
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    var burger = document.querySelector('.burger');
+    var menu = document.querySelector('.mobile-menu');
+    var toggle = function (open) {
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.classList.toggle('is-open', open);
+      menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+    burger.addEventListener('click', function () { toggle(burger.getAttribute('aria-expanded') !== 'true'); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { toggle(false); }); });
+  }
+
+  function initReveal() {
+    var els = document.querySelectorAll('.reveal, .reveal-img');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (e, i) { e.style.transitionDelay = ((i % 4) * 80) + 'ms'; io.observe(e); });
+    // Red de seguridad: a los 6 s todo visible
+    setTimeout(function () { els.forEach(function (e) { e.classList.add('is-in'); }); }, 6000);
+  }
+
+  function initParallax() {
+    var img = document.querySelector('.arch-mini');
+    if (!img || window.matchMedia('(max-width: 1000px)').matches) return;
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        var y = Math.min(window.scrollY, window.innerHeight);
+        img.style.transform = 'translate3d(0,' + (y * -0.12) + 'px,0)';
+        ticking = false;
+      });
+    }, { passive: true });
+  }
+
+  function initTilt() {
+    if (window.matchMedia('(hover: none)').matches) return;
+    document.querySelectorAll('.tilt').forEach(function (card) {
+      card.addEventListener('mousemove', function (e) {
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = 'perspective(900px) rotateY(' + (x * 7) + 'deg) rotateX(' + (-y * 7) + 'deg) translateY(-6px)';
+      });
+      card.addEventListener('mouseleave', function () { card.style.transform = ''; });
+    });
+  }
+
+  function initTabs() {
+    var tabs = document.querySelectorAll('.tab');
+    var panels = document.querySelectorAll('.menu-panel');
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        tabs.forEach(function (x) { x.classList.remove('is-active'); x.setAttribute('aria-selected', 'false'); });
+        t.classList.add('is-active'); t.setAttribute('aria-selected', 'true');
+        panels.forEach(function (p) {
+          var on = p.getAttribute('data-panel') === t.getAttribute('data-tab');
+          p.hidden = !on; p.classList.toggle('is-active', on);
+        });
+      });
+    });
+  }
+
+  function initCounters() {
+    var nums = document.querySelectorAll('[data-count]');
+    if (!nums.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target; io.unobserve(el);
+        var end = parseFloat(el.getAttribute('data-count'));
+        var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        var pre = el.getAttribute('data-prefix') || '';
+        var t0 = performance.now(), dur = 1600;
+        (function step(now) {
+          var p = Math.min((now - t0) / dur, 1);
+          var v = end * (1 - Math.pow(1 - p, 3));
+          el.textContent = pre + v.toFixed(dec).replace('.', ',');
+          if (p < 1) requestAnimationFrame(step);
+        })(t0);
+      });
+    }, { threshold: 0.05 });
+    nums.forEach(function (n) { io.observe(n); });
+  }
+
+  // Horario: marca el día de hoy y si está abierto ahora (hora de España)
+  function initOpenNow() {
+    var schedule = {
+      0: [['13:00', '17:00']], 1: [], 2: [], 3: [], 4: [],
+      5: [['13:00', '17:00'], ['20:00', '24:00']], 6: [['13:00', '17:00'], ['20:00', '24:00']]
+    };
+    var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' }));
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var toM = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
+    var row = document.querySelector('.hours tr[data-day="' + day + '"]');
+    if (row) row.classList.add('today');
+    var open = (schedule[day] || []).some(function (r) { return mins >= toM(r[0]) && mins < toM(r[1]); });
+    var dot = document.getElementById('live-dot');
+    var txt = document.getElementById('live-status');
+    if (dot && txt) {
+      dot.classList.add(open ? 'open' : 'closed');
+      txt.textContent = (open ? 'Abierto ahora' : 'Ahora cerrado') + ' · Solo con reserva';
+    }
+  }
+
+  /* ===== RESERVAS =====
+     CONFIG: pon aquí el WhatsApp del restaurante (con prefijo 34, sin espacios).
+     Si se deja vacío, el botón de WhatsApp no aparece. */
+  var CONFIG = { whatsapp: '', endpoint: 'reservar.php', maxPeople: 10 };
+
+  function initBooking() {
+    var form = document.getElementById('booking');
+    if (!form) return;
+    var SCHED = {
+      0: [['13:00', '17:00']], 1: [], 2: [], 3: [], 4: [],
+      5: [['13:00', '17:00'], ['20:00', '24:00']], 6: [['13:00', '17:00'], ['20:00', '24:00']]
+    };
+    var DAYS = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+    var DAYS_L = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+    var MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    var state = { date: null, time: null, people: 2, zone: 'Sin ocasión especial' };
+    var $ = function (id) { return document.getElementById(id); };
+    var toM = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
+    var fmtM = function (m) { return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); };
+    var madridNow = function () { return new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid' })); };
+    var iso = function (d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+    var fromIso = function (s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); };
+    var nice = function (d) { return DAYS_L[d.getDay()] + ' ' + d.getDate() + ' de ' + MONTHS[d.getMonth()]; };
+
+    function slotsFor(d) {
+      var now = madridNow(), isToday = iso(d) === iso(now);
+      var nowM = now.getHours() * 60 + now.getMinutes();
+      return (SCHED[d.getDay()] || []).map(function (r, i) {
+        var out = [];
+        for (var m = toM(r[0]); m <= toM(r[1]) - 60; m += 30) { if (!isToday || m > nowM + 45) out.push(fmtM(m)); }
+        return { label: i === 0 ? 'Comida' : 'Cena', times: out };
+      });
+    }
+
+    // Días rápidos (próximos 7)
+    var daysBox = $('days'), today = madridNow();
+    today.setHours(0, 0, 0, 0);
+    var MON = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    for (var i = 0, shown = 0; i < 42 && shown < 9; i++) {
+      var d = new Date(today); d.setDate(today.getDate() + i);
+      var hasSlots = slotsFor(d).some(function (g) { return g.times.length; });
+      if (!hasSlots) continue;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'day'; b.dataset.date = iso(d);
+      b.innerHTML = '<small>' + (i === 0 ? 'Hoy' : i === 1 ? 'Mañana' : DAYS[d.getDay()]) + '</small><strong>' + d.getDate() + '</strong><em>' + MON[d.getMonth()] + '</em>';
+      daysBox.appendChild(b); shown++;
+    }
+    var other = { value: '', addEventListener: function () {} };
+
+    function pickDate(s) {
+      state.date = s; state.time = null;
+      daysBox.querySelectorAll('.day').forEach(function (x) { x.classList.toggle('is-on', x.dataset.date === s); });
+      if (!daysBox.querySelector('.day.is-on')) other.value = s; else other.value = '';
+      renderSlots();
+    }
+    daysBox.addEventListener('click', function (e) { var b = e.target.closest('.day'); if (b && !b.disabled) pickDate(b.dataset.date); });
+    other.addEventListener('change', function () { if (other.value) pickDate(other.value); });
+
+    function renderSlots() {
+      var box = $('slots'); box.innerHTML = '';
+      if (!state.date) { box.innerHTML = '<p class="slots-empty" style="color:var(--mute)">Elige primero un día.</p>'; return; }
+      var d = fromIso(state.date);
+      if (!(SCHED[d.getDay()] || []).length) { box.innerHTML = '<p class="slots-empty">Ese día está cerrado. Elige otro día.</p>'; return; }
+      var groups = slotsFor(d), any = false;
+      groups.forEach(function (g) {
+        if (!g.times.length) return; any = true;
+        var h = document.createElement('p'); h.className = 'slot-group'; h.textContent = g.label; box.appendChild(h);
+        g.times.forEach(function (t) {
+          var s = document.createElement('button'); s.type = 'button'; s.className = 'slot'; s.textContent = t; s.dataset.t = t; box.appendChild(s);
+        });
+      });
+      if (!any) box.innerHTML = '<p class="slots-empty">No quedan horas para ese día. Prueba con otro.</p>';
+    }
+    $('slots').addEventListener('click', function (e) {
+      var s = e.target.closest('.slot'); if (!s) return;
+      state.time = s.dataset.t;
+      $('slots').querySelectorAll('.slot').forEach(function (x) { x.classList.toggle('is-on', x === s); });
+      $('err-1').textContent = '';
+    });
+
+    form.querySelectorAll('.stp').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var n = state.people + +b.dataset.d;
+        if (n < 1) n = 1;
+        if (n > CONFIG.maxPeople) { $('err-1').innerHTML = 'Para más de ' + CONFIG.maxPeople + ' personas, llámanos al <a href="tel:+34649145411" style="color:var(--gold)">649 14 54 11</a>.'; n = CONFIG.maxPeople; }
+        else $('err-1').textContent = '';
+        state.people = n; $('bk-people').textContent = n;
+      });
+    });
+    $('bk-zone').addEventListener('click', function (e) {
+      var c = e.target.closest('.chip'); if (!c) return;
+      state.zone = c.dataset.v;
+      $('bk-zone').querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('is-on', x === c); });
+    });
+
+    function summary() {
+      var d = fromIso(state.date);
+      return '<span>' + nice(d) + '</span><span>' + state.time + ' h</span><span>' + state.people + (state.people === 1 ? ' persona' : ' personas') + '</span>' + (state.zone !== 'Sin ocasión especial' ? '<span>' + state.zone + '</span>' : '');
+    }
+    function go(n) {
+      form.querySelectorAll('.bk-step').forEach(function (f) { f.classList.toggle('is-active', +f.dataset.step === n); });
+      form.querySelectorAll('.step').forEach(function (s, i) { s.classList.toggle('is-on', i < n); });
+      if (n === 2) $('bk-summary-2').innerHTML = summary();
+      var top = document.getElementById('reservar').getBoundingClientRect().top + window.scrollY - 70;
+      if (window.innerWidth < 960) window.scrollTo({ top: form.getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' });
+      else if (window.scrollY > top + 400) window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+    form.querySelectorAll('[data-go]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var n = +b.dataset.go;
+        if (n === 2) {
+          if (!state.date) { $('err-1').textContent = 'Elige un día.'; return; }
+          if (!state.time) { $('err-1').textContent = 'Elige una hora.'; return; }
+        }
+        go(n);
+      });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = $('bk-name'), phone = $('bk-phone'), email = $('bk-email'), err = $('err-2');
+      [name, phone, email].forEach(function (x) { x.classList.remove('is-bad'); });
+      if (name.value.trim().length < 2) { name.classList.add('is-bad'); err.textContent = 'Escribe tu nombre.'; name.focus(); return; }
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.classList.add('is-bad'); err.textContent = 'Escribe un teléfono válido (9 cifras).'; phone.focus(); return; }
+      if (email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) { email.classList.add('is-bad'); err.textContent = 'El email no parece correcto.'; email.focus(); return; }
+      if (!$('bk-ok').checked) { err.textContent = 'Marca la casilla de privacidad para continuar.'; return; }
+      err.textContent = '';
+      var data = {
+        fecha: state.date, fecha_texto: nice(fromIso(state.date)), hora: state.time, personas: state.people,
+        zona: state.zone, nombre: name.value.trim(), telefono: phone.value.trim(), email: email.value.trim(),
+        comentarios: $('bk-notes').value.trim(), website: $('bk-hp').value
+      };
+      var btn = $('bk-send'); btn.disabled = true; btn.textContent = 'Enviando…';
+      var msg = 'Hola, quiero reservar en Gustoso:%0A' +
+        '• ' + encodeURIComponent(data.fecha_texto + ' a las ' + data.hora) + '%0A' +
+        '• ' + encodeURIComponent(data.personas + ' personas · ' + data.zona) + '%0A' +
+        '• ' + encodeURIComponent('A nombre de ' + data.nombre + ' · ' + data.telefono) +
+        (data.comentarios ? '%0A• ' + encodeURIComponent(data.comentarios) : '');
+
+      function done(sent) {
+        btn.disabled = false; btn.textContent = 'Solicitar reserva';
+        $('bk-summary-3').innerHTML = summary();
+        if (sent) {
+          $('bk-done-title').textContent = '¡Solicitud enviada!';
+          $('bk-done-text').textContent = 'Gracias, ' + data.nombre.split(' ')[0] + '. Te llamaremos al ' + data.telefono + ' para confirmar tu mesa.';
+          $('bk-fallback').hidden = true;
+        } else {
+          $('bk-done-title').textContent = 'Tu reserva está casi lista';
+          $('bk-done-text').textContent = CONFIG.whatsapp ? 'Envíanosla por WhatsApp con un toque, o llámanos para confirmarla.' : 'Llámanos para confirmarla y te guardamos la mesa.';
+          var wa = $('bk-wa');
+          if (CONFIG.whatsapp) { wa.href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + msg; wa.hidden = false; } else { wa.hidden = true; }
+          $('bk-fallback').hidden = false;
+        }
+        go(3);
+      }
+      if (location.protocol === 'file:') { done(false); return; }
+      fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+        .then(function (r) { return r.ok ? r.json() : { ok: false }; })
+        .then(function (j) { done(!!(j && j.ok)); })
+        .catch(function () { done(false); });
+    });
+
+    $('bk-new').addEventListener('click', function () {
+      form.reset(); state.time = null; state.people = 2; $('bk-people').textContent = 2;
+      state.zone = 'Sin ocasión especial';
+      $('bk-zone').querySelectorAll('.chip').forEach(function (x, i) { x.classList.toggle('is-on', i === 0); });
+      var first = daysBox.querySelector('.day:not(:disabled)');
+      if (first) pickDate(first.dataset.date);
+      go(1);
+    });
+
+    var first = daysBox.querySelector('.day:not(:disabled)');
+    if (first) pickDate(first.dataset.date); else renderSlots();
+  }
+
+
+  /* ===== Móvil: barra inferior, carrusel y acordeones ===== */
+  function initMobile() {
+    var mq = window.matchMedia('(max-width: 760px)');
+    var bar = document.querySelector('.tabbar');
+    if (bar) setTimeout(function () { bar.classList.add('is-ready'); }, mq.matches ? 1500 : 0);
+
+    // Sección activa en la barra inferior
+    var links = bar ? bar.querySelectorAll('a[data-sec]') : [];
+    var map = { inicio: 'inicio', kasbah: 'kasbah', carta: 'carta', bodega: 'carta', grupos: 'reservar', reservar: 'reservar', visitanos: 'visitanos' };
+    if (links.length && 'IntersectionObserver' in window) {
+      var ioSec = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var key = map[en.target.id];
+          links.forEach(function (a) { a.classList.toggle('is-on', a.dataset.sec === key); });
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+      Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) ioSec.observe(el); });
+    }
+
+    // Puntos del carrusel de especialidades
+    var track = document.getElementById('dishes');
+    var dotBox = document.getElementById('strip-dots');
+    if (track && dotBox && !dotBox.children.length) {
+      for (var k = 0; k < track.children.length; k++) { var ii = document.createElement('i'); if (!k) ii.className = 'on'; dotBox.appendChild(ii); }
+    }
+    var dots = document.querySelectorAll('#strip-dots i');
+    if (track && dots.length) {
+      track.addEventListener('scroll', function () {
+        var cards = track.children, best = 0, bestD = 1e9, c = track.scrollLeft + track.clientWidth / 2;
+        for (var i = 0; i < cards.length; i++) {
+          var d = Math.abs(cards[i].offsetLeft + cards[i].offsetWidth / 2 - c);
+          if (d < bestD) { bestD = d; best = i; }
+        }
+        dots.forEach(function (dt, i) { dt.classList.toggle('on', i === best); });
+      }, { passive: true });
+    }
+
+    // Vinos: en móvil solo el primer grupo abierto
+
+  }
+
+  function initYear() { var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear(); }
+
+  function boot() {
+    safe(initSplash, 'splash');
+    safe(initNav, 'nav');
+    safe(initReveal, 'reveal');
+    safe(initParallax, 'parallax');
+    safe(initTilt, 'tilt');
+    safe(initTabs, 'tabs');
+    safe(initCounters, 'counters');
+    safe(initOpenNow, 'openNow');
+    safe(initBooking, 'booking');
+    safe(initMobile, 'mobile');
+    safe(initYear, 'year');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();
+
+</script>
+</body>
+</html>
